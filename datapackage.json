@@ -1,0 +1,676 @@
+{
+  "name": "us-union-membership",
+  "title": "US Union Membership by Sector and State",
+  "description": "How many American workers are union members, each year since 1983: in the private sector, in government and by state. One worker in ten belongs to a union today, down from one in five in 1983.",
+  "keywords": [
+    "union membership",
+    "us union membership",
+    "union membership rate",
+    "union membership by state",
+    "union density",
+    "labor unions",
+    "public sector unions",
+    "private sector unions",
+    "trade unions",
+    "organized labor",
+    "union members by year"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "US Public Domain",
+      "path": "https://www.bls.gov/opub/copyright-information.htm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Bureau of Labor Statistics, Union Members (Current Population Survey)",
+      "path": "https://www.bls.gov/news.release/union2.toc.htm"
+    },
+    {
+      "title": "US Bureau of Labor Statistics, Public Data API (LU series)",
+      "path": "https://www.bls.gov/developers/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 500,
+    "gate": {
+      "minRows": 207,
+      "key": [
+        "year",
+        "sector"
+      ],
+      "maxKeyLoss": 0,
+      "dateField": "year",
+      "resources": {
+        "data/union-membership-by-state.csv": {
+          "minRows": 1020,
+          "key": [
+            "year",
+            "state"
+          ],
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/union-membership.csv",
+      "name": "union-membership",
+      "title": "Union members in the US by sector, one row per year and sector",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "sector"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year; figures are averages over the year. 2025 leaves out October, when the survey wasn't run."
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "all, private, public (all of government), or one level of government from 2000: federal government, state government, local government. all = private + public from 2000.",
+            "constraints": {
+              "enum": [
+                "all",
+                "private",
+                "public",
+                "federal government",
+                "state government",
+                "local government"
+              ]
+            }
+          },
+          {
+            "name": "employed_thousands",
+            "type": "integer",
+            "description": "Employees aged 16 and over, in thousands. The self-employed are not counted.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "members_thousands",
+            "type": "integer",
+            "description": "Employees who belong to a union, or to an employee association similar to one, in thousands.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "members_percent",
+            "type": "number",
+            "description": "Union members as a percentage of employees: the union membership rate.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "represented_thousands",
+            "type": "integer",
+            "description": "Employees whose job is covered by a union contract, whether or not they are members, in thousands. Always at least as high as members. Blank for the private and public sectors before 2000.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "represented_percent",
+            "type": "number",
+            "description": "Employees covered by a union contract, members or not, as a percentage of employees.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "includes_farm_workers",
+            "type": "boolean",
+            "description": "False for the private and public sectors from 1983 to 1999, which leave out farm workers."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/union-membership-by-state.csv",
+      "name": "union-membership-by-state",
+      "title": "Union membership rate by state, one row per year and state",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "state"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year; figures are averages over the year. 2025 leaves out October, when the survey wasn't run."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State where the worker lives, or the District of Columbia."
+          },
+          {
+            "name": "state_code",
+            "type": "string",
+            "description": "Two-letter postal code."
+          },
+          {
+            "name": "members_percent",
+            "type": "number",
+            "description": "Union members as a percentage of employees in the state. A survey estimate: changes of a point or so from one year to the next may be chance.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "private-and-public",
+      "title": "Private-sector union membership has fallen from 17% to 6% since 1983; in government it's about a third",
+      "description": "Union members as a share of employees, 1983 to 2025. In government the rate has slipped from 37% to 33%. Among all workers it has halved, from 20% to 10%. Members only: workers covered by a union contract who haven't joined are left out, and so are the self-employed. Private and government rates leave out farm workers before 2000.",
+      "resources": [
+        "union-membership"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.members_percent)",
+            "as": "v"
+          },
+          {
+            "filter": "indexof(['all','private','public'], datum.sector) >= 0"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              },
+              {
+                "op": "min",
+                "field": "yr",
+                "as": "first"
+              }
+            ]
+          },
+          {
+            "calculate": "datum.sector === 'all' ? 'All workers' : datum.sector === 'public' ? 'Government' : 'Private sector'",
+            "as": "who"
+          },
+          {
+            "calculate": "datum.last + 9",
+            "as": "room"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "title": null,
+                "scale": {
+                  "domainMin": 1981,
+                  "nice": false
+                },
+                "axis": {
+                  "format": "d",
+                  "values": [
+                    1985,
+                    1995,
+                    2005,
+                    2015,
+                    2025,
+                    2035
+                  ],
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Union members, % of employees",
+                "scale": {
+                  "domain": [
+                    0,
+                    42
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "values": [
+                    0,
+                    10,
+                    20,
+                    30,
+                    40
+                  ],
+                  "grid": true,
+                  "gridColor": "#e5e7eb"
+                }
+              },
+              "color": {
+                "field": "who",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Private sector",
+                    "Government",
+                    "All workers"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "who",
+                  "title": "Workers"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Union members, %",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.sector === 'public' && datum.yr === datum.last"
+              },
+              {
+                "calculate": "'Government ' + format(datum.v, '.0f') + '%'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "dy": 0,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#2563eb"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.sector === 'all' && datum.yr === datum.last"
+              },
+              {
+                "calculate": "'All workers ' + format(datum.v, '.0f') + '%'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "dy": -9,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.sector === 'private' && datum.yr === datum.last"
+              },
+              {
+                "calculate": "'Private sector ' + format(datum.v, '.0f') + '%'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "dy": 0,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.sector === 'public' && datum.yr === datum.first"
+              },
+              {
+                "calculate": "format(datum.v, '.0f') + '%'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": 0,
+              "dy": -14,
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "color": "#2563eb"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.sector === 'all' && datum.yr === datum.first"
+              },
+              {
+                "calculate": "format(datum.v, '.0f') + '%'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": 0,
+              "dy": -12,
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.sector === 'private' && datum.yr === datum.first"
+              },
+              {
+                "calculate": "format(datum.v, '.0f') + '%'",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dx": 0,
+              "dy": 26,
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "opacity": 0,
+              "tooltip": null
+            },
+            "encoding": {
+              "x": {
+                "field": "room",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "states-ranked",
+      "title": "A quarter of workers in Hawaii are union members, but under 3% in Arkansas, South Dakota and the Carolinas",
+      "description": "Union members as a share of employees in each state and the District of Columbia in 2025. Hawaii comes first at 25% and New York second at 21%; the national rate is 10%. These are survey estimates, so states less than a point or two apart are too close to rank with confidence.",
+      "resources": [
+        "union-membership-by-state"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 17
+        },
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ]
+          },
+          {
+            "filter": "datum.yr === datum.last"
+          },
+          {
+            "calculate": "toNumber(datum.members_percent)",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "v",
+                "as": "hi"
+              }
+            ]
+          },
+          {
+            "calculate": "format(datum.v, '.1f') + '%'",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "state",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelFontSize": 12,
+              "labelLimit": 160
+            }
+          },
+          "x": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Union members, % of employees",
+            "scale": {
+              "domain": [
+                0,
+                28
+              ],
+              "nice": false
+            },
+            "axis": {
+              "orient": "top",
+              "values": [
+                0,
+                5,
+                10,
+                15,
+                20,
+                25
+              ],
+              "grid": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.v === datum.hi || datum.v < 3",
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "state",
+                  "title": "State"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Union members, %",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 11,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

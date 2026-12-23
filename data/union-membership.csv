@@ -1,0 +1,208 @@
+year,sector,employed_thousands,members_thousands,members_percent,represented_thousands,represented_percent,includes_farm_workers
+1983,all,88290,17717,20.1,20532,23.3,true
+1983,private,71225,11933,16.8,,,false
+1983,public,15618,5735,36.7,,,false
+1984,all,92194,17340,18.8,19932,21.6,true
+1984,private,74931,11647,15.5,,,false
+1984,public,15809,5654,35.8,,,false
+1985,all,94521,16996,18.0,19358,20.5,true
+1985,private,77044,11227,14.6,,,false
+1985,public,16050,5740,35.8,,,false
+1986,all,96903,16975,17.5,19278,19.9,true
+1986,private,79091,11051,14.0,,,false
+1986,public,16374,5888,36.0,,,false
+1987,all,99303,16913,17.0,19051,19.2,true
+1987,private,80993,10826,13.4,,,false
+1987,public,16841,6055,36.0,,,false
+1988,all,101407,17002,16.8,19241,19.0,true
+1988,private,82741,10674,12.9,,,false
+1988,public,17175,6298,36.7,,,false
+1989,all,103480,16960,16.4,19198,18.6,true
+1989,private,84504,10520,12.4,,,false
+1989,public,17476,6422,36.7,,,false
+1990,all,104876,16776,16.0,19105,18.2,true
+1990,private,85493,10271,12.0,,,false
+1990,public,17791,6475,36.4,,,false
+1991,all,103723,16612,16.0,18790,18.1,true
+1991,private,84138,9965,11.8,,,false
+1991,public,18010,6614,36.7,,,false
+1992,all,104668,16418,15.7,18578,17.7,true
+1992,private,84917,9744,11.5,,,false
+1992,public,18193,6637,36.5,,,false
+1993,all,106101,16627,15.7,18682,17.6,true
+1993,private,85882,9603,11.2,,,false
+1993,public,18691,7000,37.5,,,false
+1994,all,107989,16748,15.5,18850,17.5,true
+1994,private,88163,9620,10.9,,,false
+1994,public,18339,7094,38.7,,,false
+1995,all,110038,16360,14.9,18346,16.7,true
+1995,private,90121,9400,10.4,,,false
+1995,public,18342,6926,37.8,,,false
+1996,all,111960,16269,14.5,18158,16.2,true
+1996,private,92059,9385,10.2,,,false
+1996,public,18191,6852,37.7,,,false
+1997,all,114533,16110,14.1,17923,15.6,true
+1997,private,94705,9327,9.8,,,false
+1997,public,18147,6747,37.2,,,false
+1998,all,116730,16211,13.9,17918,15.4,true
+1998,private,96590,9280,9.6,,,false
+1998,public,18401,6905,37.5,,,false
+1999,all,118963,16477,13.9,18182,15.3,true
+1999,private,98304,9376,9.5,,,false
+1999,public,18938,7058,37.3,,,false
+2000,all,122089,16334,13.4,18153,14.9,true
+2000,private,102828,9219,9.0,10095,9.8,true
+2000,public,19261,7115,36.9,8058,41.8,true
+2000,federal government,3321,1045,31.5,,,true
+2000,state government,5471,1626,29.7,,,true
+2000,local government,10468,4444,42.4,,,true
+2001,all,122229,16305,13.3,18026,14.7,true
+2001,private,102775,9148,8.9,9973,9.7,true
+2001,public,19454,7157,36.8,8053,41.4,true
+2001,federal government,3336,1052,31.5,,,true
+2001,state government,5661,1725,30.5,,,true
+2001,local government,10458,4380,41.9,,,true
+2002,all,121826,16145,13.3,17695,14.5,true
+2002,private,102153,8800,8.6,9535,9.3,true
+2002,public,19673,7346,37.3,8160,41.5,true
+2002,federal government,3318,1068,32.2,,,true
+2002,state government,5637,1745,31.0,,,true
+2002,local government,10719,4533,42.3,,,true
+2003,all,122358,15776,12.9,17448,14.3,true
+2003,private,102648,8452,8.2,9264,9.0,true
+2003,public,19710,7324,37.2,8185,41.5,true
+2003,federal government,3247,1004,30.9,,,true
+2003,state government,5636,1706,30.3,,,true
+2003,local government,10827,4614,42.6,,,true
+2004,all,123554,15472,12.5,17087,13.8,true
+2004,private,103584,8205,7.9,8956,8.6,true
+2004,public,19970,7267,36.4,8131,40.7,true
+2004,federal government,3298,985,29.9,,,true
+2004,state government,5712,1751,30.7,,,true
+2004,local government,10961,4532,41.3,,,true
+2005,all,125889,15685,12.5,17223,13.7,true
+2005,private,105508,8255,7.8,8962,8.5,true
+2005,public,20381,7430,36.5,8262,40.5,true
+2005,federal government,3427,954,27.8,,,true
+2005,state government,5874,1838,31.3,,,true
+2005,local government,11080,4638,41.9,,,true
+2006,all,128237,15359,12.0,16860,13.1,true
+2006,private,107846,7981,7.4,8688,8.1,true
+2006,public,20392,7378,36.2,8172,40.1,true
+2006,federal government,3381,960,28.4,,,true
+2006,state government,6102,1843,30.2,,,true
+2006,local government,10908,4575,41.9,,,true
+2007,all,129767,15670,12.1,17243,13.3,true
+2007,private,108714,8114,7.5,8870,8.2,true
+2007,public,21053,7557,35.9,8373,39.8,true
+2007,federal government,3423,916,26.8,,,true
+2007,state government,6384,1943,30.4,,,true
+2007,local government,11246,4698,41.8,,,true
+2008,all,129377,16098,12.4,17761,13.7,true
+2008,private,108073,8265,7.6,9084,8.4,true
+2008,public,21305,7832,36.8,8676,40.7,true
+2008,federal government,3542,994,28.1,,,true
+2008,state government,6176,1955,31.6,,,true
+2008,local government,11586,4884,42.2,,,true
+2009,all,124490,15327,12.3,16904,13.6,true
+2009,private,103357,7431,7.2,8226,8.0,true
+2009,public,21133,7896,37.4,8677,41.1,true
+2009,federal government,3594,1005,28.0,,,true
+2009,state government,6294,2025,32.2,,,true
+2009,local government,11244,4867,43.3,,,true
+2010,all,124073,14715,11.9,16290,13.1,true
+2010,private,103040,7092,6.9,7884,7.7,true
+2010,public,21033,7623,36.2,8406,40.0,true
+2010,federal government,3670,984,26.8,,,true
+2010,state government,6328,1969,31.1,,,true
+2010,local government,11035,4670,42.3,,,true
+2011,all,125187,14764,11.8,16290,13.0,true
+2011,private,104737,7202,6.9,7969,7.6,true
+2011,public,20450,7562,37.0,8321,40.7,true
+2011,federal government,3568,1004,28.1,,,true
+2011,state government,6261,1973,31.5,,,true
+2011,local government,10621,4586,43.2,,,true
+2012,all,127577,14366,11.3,15922,12.5,true
+2012,private,107191,7037,6.6,7851,7.3,true
+2012,public,20385,7328,35.9,8072,39.6,true
+2012,federal government,3552,956,26.9,,,true
+2012,state government,6279,1968,31.3,,,true
+2012,local government,10554,4404,41.7,,,true
+2013,all,129110,14528,11.3,16028,12.4,true
+2013,private,108681,7318,6.7,8128,7.5,true
+2013,public,20429,7210,35.3,7900,38.7,true
+2013,federal government,3515,932,26.5,,,true
+2013,state government,6353,1966,30.9,,,true
+2013,local government,10561,4311,40.8,,,true
+2014,all,131431,14576,11.1,16152,12.3,true
+2014,private,111228,7359,6.6,8224,7.4,true
+2014,public,20203,7218,35.7,7927,39.2,true
+2014,federal government,3408,939,27.5,,,true
+2014,state government,6264,1867,29.8,,,true
+2014,local government,10532,4412,41.9,,,true
+2015,all,133743,14795,11.1,16441,12.3,true
+2015,private,113152,7554,6.7,8411,7.4,true
+2015,public,20591,7241,35.2,8031,39.0,true
+2015,federal government,3591,979,27.3,,,true
+2015,state government,6875,2079,30.2,,,true
+2015,local government,10126,4183,41.3,,,true
+2016,all,136101,14555,10.7,16271,12.0,true
+2016,private,115417,7435,6.4,8437,7.3,true
+2016,public,20684,7120,34.4,7834,37.9,true
+2016,federal government,3674,1006,27.4,,,true
+2016,state government,6965,2064,29.6,,,true
+2016,local government,10045,4050,40.3,,,true
+2017,all,137890,14817,10.7,16444,11.9,true
+2017,private,116935,7601,6.5,8494,7.3,true
+2017,public,20956,7216,34.4,7951,37.9,true
+2017,federal government,3652,972,26.6,,,true
+2017,state government,7103,2153,30.3,,,true
+2017,local government,10201,4091,40.1,,,true
+2018,all,140099,14744,10.5,16380,11.7,true
+2018,private,118968,7578,6.4,8512,7.2,true
+2018,public,21131,7167,33.9,7868,37.2,true
+2018,federal government,3707,977,26.4,,,true
+2018,state government,7109,2035,28.6,,,true
+2018,local government,10315,4155,40.3,,,true
+2019,all,141737,14574,10.3,16383,11.6,true
+2019,private,120714,7508,6.2,8562,7.1,true
+2019,public,21023,7066,33.6,7821,37.2,true
+2019,federal government,3798,974,25.6,,,true
+2019,state government,6958,2043,29.4,,,true
+2019,local government,10267,4050,39.4,,,true
+2020,all,132174,14253,10.8,15939,12.1,true
+2020,private,111542,7080,6.3,8018,7.2,true
+2020,public,20632,7173,34.8,7921,38.4,true
+2020,federal government,3892,1014,26.0,,,true
+2020,state government,6980,2085,29.9,,,true
+2020,local government,9760,4074,41.7,,,true
+2021,all,136393,14012,10.3,15802,11.6,true
+2021,private,115767,7030,6.1,8055,7.0,true
+2021,public,20626,6982,33.9,7747,37.6,true
+2021,federal government,3820,951,24.9,,,true
+2021,state government,6866,2033,29.6,,,true
+2021,local government,9940,3999,40.2,,,true
+2022,all,141673,14285,10.1,16002,11.3,true
+2022,private,120356,7223,6.0,8167,6.8,true
+2022,public,21318,7062,33.1,7835,36.8,true
+2022,federal government,3989,972,24.4,,,true
+2022,state government,7157,2142,29.9,,,true
+2022,local government,10171,3948,38.8,,,true
+2023,all,144541,14424,10.0,16193,11.2,true
+2023,private,122963,7414,6.0,8428,6.9,true
+2023,public,21577,7010,32.5,7765,36.0,true
+2023,federal government,4106,1032,25.1,,,true
+2023,state government,7417,2122,28.6,,,true
+2023,local government,10053,3856,38.4,,,true
+2024,all,144522,14255,9.9,16023,11.1,true
+2024,private,122684,7230,5.9,8216,6.7,true
+2024,public,21838,7025,32.2,7807,35.7,true
+2024,federal government,4170,1056,25.3,,,true
+2024,state government,7524,2096,27.9,,,true
+2024,local government,10144,3873,38.2,,,true
+2025,all,146661,14665,10.0,16486,11.2,true
+2025,private,124561,7384,5.9,8443,6.8,true
+2025,public,22100,7280,32.9,8043,36.4,true
+2025,federal government,4131,1124,27.2,,,true
+2025,state government,7783,2304,29.6,,,true
+2025,local government,10186,3853,37.8,,,true
