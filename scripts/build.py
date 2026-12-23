@@ -2,7 +2,7 @@
     python3 scripts/build.py        (standard library only)
 
 Stops if a series, state or year is missing, a value or footnote is new, a rate doesn't match its two numbers, or the
-sectors don't add up. What BLS doesn't publish (some private-sector figures before 2000) stays blank, never 0.
+sectors don't add up. What the BLS API doesn't have (some private-sector figures before 2000) stays blank, never 0.
 """
 import csv, json, pathlib, re
 

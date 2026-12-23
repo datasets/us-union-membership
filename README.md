@@ -6,7 +6,7 @@ Updated annually, after the US Bureau of Labor Statistics (BLS) publishes the ne
 
 - **In the private sector, membership has fallen from 17% to 6%.** That is about one worker in 17. The number of members has dropped too, from 12 million to 7.4 million, while the private workforce has grown by more than 70%.
 - **In government it is about a third.** The rate was 37% in 1983 and is 33% now. It is highest in local government, at 38%.
-- **Half of all union members now work in government,** which has 15% of all employees. In 1983 it was one in three.
+- **Half of all union members now work in government,** which has 15% of all employees. In 1983 a third of members did.
 - **Hawaii and New York lead the states.** In 2025 a quarter of workers in Hawaii were union members, and a fifth in New York. In Arkansas, South Dakota and the two Carolinas it was under 3%.
 - **Wisconsin has seen the biggest fall since 2000,** from 18% to 6%. Michigan comes next, from 20% to 13%. The rate is lower than in 2000 in 46 of the 50 states.
 
@@ -31,7 +31,7 @@ The share of employees who are union members in each state and the District of C
 - **Only employees count.** The self-employed are left out, even if they run their own company.
 - **State figures are survey estimates.** Hawaii's went from 22% in 2022 to 26.5% in 2024 and back to 25%. A change of a point or two in one year may be chance, and states that close together can't be ranked with confidence.
 - **2025 is an average of 11 months.** The survey wasn't carried out in October because of the federal government shutdown.
-- **Two breaks in the series.** The private and public rows leave out farm workers before 2000; with them, the private rate for 1983 would be about 16.5% rather than 16.8%. The survey was also redesigned in 1994, and BLS [said then](https://fraser.stlouisfed.org/title/9673/item/707717/content/txt/union2_19950209) that the figures were "not directly comparable with those for prior years".
+- **Breaks in the series.** The private and public rows leave out farm workers before 2000; with them, we work out that the private rate for 1983 would be about 16.5% rather than 16.8%. From 2000 the numbers of workers use new population estimates, so BLS [doesn't treat them](https://fraser.stlouisfed.org/title/9673/item/707725/content/txt/union2_20030225) as strictly comparable with earlier years. The survey was also redesigned in 1994, and BLS [said then](https://fraser.stlouisfed.org/title/9673/item/707717/content/txt/union2_19950209) that the figures were "not directly comparable with those for prior years".
 
 For other countries, see [Trade Union Membership by Country](https://datahub.io/core/trade-union-density). For large strikes in the US, see [US Major Strikes](https://datahub.io/core/us-major-strikes).
 
@@ -39,7 +39,7 @@ For other countries, see [Trade Union Membership by Country](https://datahub.io/
 
 Source: US Bureau of Labor Statistics, union affiliation data from the Current Population Survey, published each year as [Union Members](https://www.bls.gov/news.release/union2.toc.htm). Retrieved on 23 December 2026 through the BLS [Public Data API](https://www.bls.gov/developers/). The replies are in [`archive/`](https://github.com/datasets/us-union-membership/tree/main/archive).
 
-Licence: US public domain. BLS says of what it publishes: "You are free to use our public domain material without specific permission, although we do ask that you cite the Bureau of Labor Statistics as the source" ([copyright information](https://www.bls.gov/opub/copyright-information.htm)). As its [API terms](https://www.bls.gov/developers/termsOfService.htm) require: BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.
+Licence: US public domain. The figures are the work of a US government agency, free to reuse without permission. BLS asks to be cited as the source ([copyright information](https://www.bls.gov/opub/copyright-information.htm)). The figures came through its API ([terms](https://www.bls.gov/developers/termsOfService.htm)). BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.
 
 ## Upkeep
 
