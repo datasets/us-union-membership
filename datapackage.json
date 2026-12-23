@@ -47,7 +47,7 @@
       "dateField": "year",
       "resources": {
         "data/union-membership-by-state.csv": {
-          "minRows": 1020,
+          "minRows": 1326,
           "key": [
             "year",
             "state"

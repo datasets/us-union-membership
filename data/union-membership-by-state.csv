@@ -1,4 +1,310 @@
 year,state,state_code,members_percent
+2000,Alabama,AL,9.6
+2000,Alaska,AK,21.6
+2000,Arizona,AZ,6.6
+2000,Arkansas,AR,5.8
+2000,California,CA,15.5
+2000,Colorado,CO,9.4
+2000,Connecticut,CT,16.4
+2000,Delaware,DE,12.8
+2000,District of Columbia,DC,14.4
+2000,Florida,FL,6.8
+2000,Georgia,GA,6.5
+2000,Hawaii,HI,24.8
+2000,Idaho,ID,7.8
+2000,Illinois,IL,18.3
+2000,Indiana,IN,15.4
+2000,Iowa,IA,13.2
+2000,Kansas,KS,9.0
+2000,Kentucky,KY,12.2
+2000,Louisiana,LA,7.2
+2000,Maine,ME,13.8
+2000,Maryland,MD,14.6
+2000,Massachusetts,MA,14.2
+2000,Michigan,MI,20.3
+2000,Minnesota,MN,18.2
+2000,Mississippi,MS,6.2
+2000,Missouri,MO,13.2
+2000,Montana,MT,13.8
+2000,Nebraska,NE,8.4
+2000,Nevada,NV,17.1
+2000,New Hampshire,NH,10.2
+2000,New Jersey,NJ,20.6
+2000,New Mexico,NM,8.1
+2000,New York,NY,24.9
+2000,North Carolina,NC,4.0
+2000,North Dakota,ND,6.4
+2000,Ohio,OH,17.4
+2000,Oklahoma,OK,6.9
+2000,Oregon,OR,15.7
+2000,Pennsylvania,PA,16.9
+2000,Rhode Island,RI,18.0
+2000,South Carolina,SC,4.2
+2000,South Dakota,SD,5.6
+2000,Tennessee,TN,9.1
+2000,Texas,TX,6.1
+2000,Utah,UT,7.4
+2000,Vermont,VT,10.4
+2000,Virginia,VA,5.8
+2000,Washington,WA,17.9
+2000,West Virginia,WV,14.3
+2000,Wisconsin,WI,17.8
+2000,Wyoming,WY,8.8
+2001,Alabama,AL,10.0
+2001,Alaska,AK,21.5
+2001,Arizona,AZ,6.1
+2001,Arkansas,AR,6.5
+2001,California,CA,16.1
+2001,Colorado,CO,8.9
+2001,Connecticut,CT,15.1
+2001,Delaware,DE,12.6
+2001,District of Columbia,DC,15.8
+2001,Florida,FL,6.4
+2001,Georgia,GA,7.0
+2001,Hawaii,HI,22.9
+2001,Idaho,ID,7.4
+2001,Illinois,IL,18.1
+2001,Indiana,IN,14.6
+2001,Iowa,IA,13.0
+2001,Kansas,KS,9.2
+2001,Kentucky,KY,11.2
+2001,Louisiana,LA,7.7
+2001,Maine,ME,13.0
+2001,Maryland,MD,13.5
+2001,Massachusetts,MA,14.8
+2001,Michigan,MI,21.2
+2001,Minnesota,MN,17.7
+2001,Mississippi,MS,5.5
+2001,Missouri,MO,13.4
+2001,Montana,MT,13.3
+2001,Nebraska,NE,8.1
+2001,Nevada,NV,16.5
+2001,New Hampshire,NH,10.1
+2001,New Jersey,NJ,19.3
+2001,New Mexico,NM,7.9
+2001,New York,NY,25.8
+2001,North Carolina,NC,4.0
+2001,North Dakota,ND,7.3
+2001,Ohio,OH,17.6
+2001,Oklahoma,OK,8.6
+2001,Oregon,OR,15.4
+2001,Pennsylvania,PA,17.0
+2001,Rhode Island,RI,16.4
+2001,South Carolina,SC,5.1
+2001,South Dakota,SD,5.9
+2001,Tennessee,TN,8.0
+2001,Texas,TX,5.9
+2001,Utah,UT,7.2
+2001,Vermont,VT,11.0
+2001,Virginia,VA,5.5
+2001,Washington,WA,17.9
+2001,West Virginia,WV,14.1
+2001,Wisconsin,WI,16.1
+2001,Wyoming,WY,8.9
+2002,Alabama,AL,9.1
+2002,Alaska,AK,24.4
+2002,Arizona,AZ,5.5
+2002,Arkansas,AR,5.9
+2002,California,CA,17.5
+2002,Colorado,CO,7.9
+2002,Connecticut,CT,16.8
+2002,Delaware,DE,10.9
+2002,District of Columbia,DC,13.9
+2002,Florida,FL,5.7
+2002,Georgia,GA,6.0
+2002,Hawaii,HI,24.5
+2002,Idaho,ID,6.9
+2002,Illinois,IL,19.6
+2002,Indiana,IN,13.4
+2002,Iowa,IA,11.1
+2002,Kansas,KS,8.2
+2002,Kentucky,KY,10.1
+2002,Louisiana,LA,8.4
+2002,Maine,ME,13.0
+2002,Maryland,MD,14.4
+2002,Massachusetts,MA,14.2
+2002,Michigan,MI,21.0
+2002,Minnesota,MN,17.6
+2002,Mississippi,MS,6.7
+2002,Missouri,MO,13.2
+2002,Montana,MT,14.2
+2002,Nebraska,NE,8.1
+2002,Nevada,NV,15.3
+2002,New Hampshire,NH,9.8
+2002,New Jersey,NJ,19.6
+2002,New Mexico,NM,6.8
+2002,New York,NY,25.3
+2002,North Carolina,NC,3.4
+2002,North Dakota,ND,8.2
+2002,Ohio,OH,16.8
+2002,Oklahoma,OK,9.0
+2002,Oregon,OR,15.5
+2002,Pennsylvania,PA,15.6
+2002,Rhode Island,RI,17.3
+2002,South Carolina,SC,4.9
+2002,South Dakota,SD,5.6
+2002,Tennessee,TN,9.1
+2002,Texas,TX,5.1
+2002,Utah,UT,6.3
+2002,Vermont,VT,9.6
+2002,Virginia,VA,6.0
+2002,Washington,WA,18.5
+2002,West Virginia,WV,13.3
+2002,Wisconsin,WI,15.6
+2002,Wyoming,WY,7.8
+2003,Alabama,AL,8.1
+2003,Alaska,AK,22.3
+2003,Arizona,AZ,5.2
+2003,Arkansas,AR,4.8
+2003,California,CA,16.8
+2003,Colorado,CO,7.8
+2003,Connecticut,CT,15.4
+2003,Delaware,DE,11.4
+2003,District of Columbia,DC,14.6
+2003,Florida,FL,6.1
+2003,Georgia,GA,6.7
+2003,Hawaii,HI,23.8
+2003,Idaho,ID,7.0
+2003,Illinois,IL,17.9
+2003,Indiana,IN,11.8
+2003,Iowa,IA,11.5
+2003,Kansas,KS,7.9
+2003,Kentucky,KY,10.4
+2003,Louisiana,LA,6.5
+2003,Maine,ME,12.8
+2003,Maryland,MD,14.3
+2003,Massachusetts,MA,14.2
+2003,Michigan,MI,21.9
+2003,Minnesota,MN,17.0
+2003,Mississippi,MS,5.0
+2003,Missouri,MO,13.2
+2003,Montana,MT,14.0
+2003,Nebraska,NE,7.9
+2003,Nevada,NV,14.4
+2003,New Hampshire,NH,9.3
+2003,New Jersey,NJ,19.5
+2003,New Mexico,NM,7.6
+2003,New York,NY,24.6
+2003,North Carolina,NC,3.1
+2003,North Dakota,ND,7.3
+2003,Ohio,OH,16.7
+2003,Oklahoma,OK,6.8
+2003,Oregon,OR,15.7
+2003,Pennsylvania,PA,15.1
+2003,Rhode Island,RI,17.0
+2003,South Carolina,SC,4.2
+2003,South Dakota,SD,5.4
+2003,Tennessee,TN,7.5
+2003,Texas,TX,5.6
+2003,Utah,UT,5.2
+2003,Vermont,VT,9.7
+2003,Virginia,VA,6.5
+2003,Washington,WA,19.7
+2003,West Virginia,WV,13.1
+2003,Wisconsin,WI,15.9
+2003,Wyoming,WY,8.0
+2004,Alabama,AL,9.7
+2004,Alaska,AK,20.1
+2004,Arizona,AZ,6.3
+2004,Arkansas,AR,4.8
+2004,California,CA,16.5
+2004,Colorado,CO,8.4
+2004,Connecticut,CT,15.3
+2004,Delaware,DE,12.4
+2004,District of Columbia,DC,12.7
+2004,Florida,FL,6.0
+2004,Georgia,GA,6.4
+2004,Hawaii,HI,23.7
+2004,Idaho,ID,5.8
+2004,Illinois,IL,16.8
+2004,Indiana,IN,11.4
+2004,Iowa,IA,10.5
+2004,Kansas,KS,8.4
+2004,Kentucky,KY,9.6
+2004,Louisiana,LA,7.6
+2004,Maine,ME,11.3
+2004,Maryland,MD,10.9
+2004,Massachusetts,MA,13.5
+2004,Michigan,MI,21.6
+2004,Minnesota,MN,17.5
+2004,Mississippi,MS,4.8
+2004,Missouri,MO,12.4
+2004,Montana,MT,11.7
+2004,Nebraska,NE,8.3
+2004,Nevada,NV,12.5
+2004,New Hampshire,NH,9.9
+2004,New Jersey,NJ,19.8
+2004,New Mexico,NM,6.7
+2004,New York,NY,25.3
+2004,North Carolina,NC,2.7
+2004,North Dakota,ND,7.7
+2004,Ohio,OH,15.2
+2004,Oklahoma,OK,6.1
+2004,Oregon,OR,15.2
+2004,Pennsylvania,PA,15.0
+2004,Rhode Island,RI,16.3
+2004,South Carolina,SC,3.0
+2004,South Dakota,SD,6.0
+2004,Tennessee,TN,6.7
+2004,Texas,TX,5.0
+2004,Utah,UT,5.8
+2004,Vermont,VT,9.8
+2004,Virginia,VA,5.3
+2004,Washington,WA,19.3
+2004,West Virginia,WV,14.2
+2004,Wisconsin,WI,16.0
+2004,Wyoming,WY,8.0
+2005,Alabama,AL,10.2
+2005,Alaska,AK,22.8
+2005,Arizona,AZ,6.1
+2005,Arkansas,AR,4.8
+2005,California,CA,16.5
+2005,Colorado,CO,8.3
+2005,Connecticut,CT,15.9
+2005,Delaware,DE,11.8
+2005,District of Columbia,DC,11.3
+2005,Florida,FL,5.4
+2005,Georgia,GA,5.0
+2005,Hawaii,HI,25.8
+2005,Idaho,ID,5.2
+2005,Illinois,IL,16.9
+2005,Indiana,IN,12.4
+2005,Iowa,IA,11.5
+2005,Kansas,KS,7.0
+2005,Kentucky,KY,9.7
+2005,Louisiana,LA,6.4
+2005,Maine,ME,11.9
+2005,Maryland,MD,13.3
+2005,Massachusetts,MA,13.9
+2005,Michigan,MI,20.5
+2005,Minnesota,MN,15.7
+2005,Mississippi,MS,7.1
+2005,Missouri,MO,11.5
+2005,Montana,MT,10.7
+2005,Nebraska,NE,8.3
+2005,Nevada,NV,13.8
+2005,New Hampshire,NH,10.4
+2005,New Jersey,NJ,20.5
+2005,New Mexico,NM,8.1
+2005,New York,NY,26.1
+2005,North Carolina,NC,2.9
+2005,North Dakota,ND,7.3
+2005,Ohio,OH,16.0
+2005,Oklahoma,OK,5.4
+2005,Oregon,OR,14.5
+2005,Pennsylvania,PA,13.8
+2005,Rhode Island,RI,15.9
+2005,South Carolina,SC,2.3
+2005,South Dakota,SD,5.9
+2005,Tennessee,TN,5.4
+2005,Texas,TX,5.3
+2005,Utah,UT,4.9
+2005,Vermont,VT,10.8
+2005,Virginia,VA,4.8
+2005,Washington,WA,19.1
+2005,West Virginia,WV,14.4
+2005,Wisconsin,WI,16.1
+2005,Wyoming,WY,7.9
 2006,Alabama,AL,8.8
 2006,Alaska,AK,22.2
 2006,Arizona,AZ,7.6

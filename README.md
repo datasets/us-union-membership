@@ -1,4 +1,4 @@
-One American worker in ten belongs to a union, down from one in five in 1983. This dataset gives the number and share of employees who are union members every year since 1983, for the private sector and for government, and the share in each state since 2006.
+One American worker in ten belongs to a union, down from one in five in 1983. This dataset gives the number and share of employees who are union members every year since 1983, for the private sector and for government, and the share in each state since 2000.
 
 Updated annually, after the US Bureau of Labor Statistics (BLS) publishes the new year's figures, usually in January or February (see Upkeep).
 
@@ -8,7 +8,7 @@ Updated annually, after the US Bureau of Labor Statistics (BLS) publishes the ne
 - **In government it is about a third.** The rate was 37% in 1983 and is 33% now. It is highest in local government, at 38%.
 - **Half of all union members now work in government,** which has 15% of all employees. In 1983 it was one in three.
 - **Hawaii and New York lead the states.** In 2025 a quarter of workers in Hawaii were union members, and a fifth in New York. In Arkansas, South Dakota and the two Carolinas it was under 3%.
-- **Wisconsin has seen the biggest fall since 2006,** from 15% to 6%. Michigan comes next, from 20% to 13%. The rate is lower than in 2006 in 39 of the 50 states.
+- **Wisconsin has seen the biggest fall since 2000,** from 18% to 6%. Michigan comes next, from 20% to 13%. The rate is lower than in 2000 in 46 of the 50 states.
 
 ## Data
 
@@ -23,7 +23,7 @@ One row per year and sector: all workers, private, public (all of government) an
 
 ### data/union-membership-by-state.csv
 
-The share of employees who are union members in each state and the District of Columbia, every year since 2006.
+The share of employees who are union members in each state and the District of Columbia, every year since 2000.
 
 ## Caveats
 
@@ -32,7 +32,6 @@ The share of employees who are union members in each state and the District of C
 - **State figures are survey estimates.** Hawaii's went from 22% in 2022 to 26.5% in 2024 and back to 25%. A change of a point or two in one year may be chance, and states that close together can't be ranked with confidence.
 - **2025 is an average of 11 months.** The survey wasn't carried out in October because of the federal government shutdown.
 - **Two breaks in the series.** The private and public rows leave out farm workers before 2000; with them, the private rate for 1983 would be about 16.5% rather than 16.8%. The survey was also redesigned in 1994, and BLS [said then](https://fraser.stlouisfed.org/title/9673/item/707717/content/txt/union2_19950209) that the figures were "not directly comparable with those for prior years".
-- **State figures start in 2006 here.** BLS has them from 2000.
 
 For other countries, see [Trade Union Membership by Country](https://datahub.io/core/trade-union-density). For large strikes in the US, see [US Major Strikes](https://datahub.io/core/us-major-strikes).
 
