@@ -187,7 +187,7 @@
     {
       "name": "private-and-public",
       "title": "Private-sector union membership has fallen from 17% to 6% since 1983; in government it's about a third",
-      "description": "Union members as a share of employees, 1983 to 2025. In government the rate has slipped from 37% to 33%. Among all workers it has halved, from 20% to 10%. Members only: workers covered by a union contract who haven't joined are left out, and so are the self-employed. Private and government rates leave out farm workers before 2000.",
+      "description": "Union members as a share of employees, since 1983. In government the rate has slipped from 37% to 33%. Among all workers it has halved, from 20% to 10%. Members only: workers covered by a union contract who haven't joined are left out, and so are the self-employed. Private and government rates leave out farm workers before 2000.",
       "resources": [
         "union-membership"
       ],
